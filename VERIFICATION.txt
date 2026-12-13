@@ -1,0 +1,40 @@
+Sun’s distinct powers conjecture for elements of large order
+Local verification on 13 December 2026
+
+Lean 4.33.1, revision 819816b2e0a3bf405af45ae5c7af2491d8f5bee6
+Mathlib v4.33.1, revision 0df444a360eaa60ab8c11dca51a86af692955474
+
+Lean checked SunDistinctPowers.lean against cached Mathlib independently.
+The optional integration check compiled the upstream statement, four
+reductions, both proof modules and Audit.lean in a temporary directory.
+The target checked was OMA.R_arxiv_1811_10503_R2_H2_R1_H1_R1.H2.
+SunAudit.remaining is an implication with SunAudit.SmallPrime as a premise.
+Neither the general conjecture nor that premise is proved here.
+
+Lean axiom reports
+
+'SunDistinctPowers.parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SunDistinctPowers.large_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SunAudit.eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SunAudit.nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SunAudit.via_children' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SunAudit.remaining' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+SHA-256 of local verification inputs
+
+16856396c1ff02c471cddc944de2aa71f8ce9f0be2e1562e7e321d4e549826bd  SunDistinctPowers.lean
+39f38ee0739fcfc230a701a572daffbbc4f3dce8bf7fc2290595aaeb27022f02  SunMiddle.lean
+7f5141fee7460f28af27de83b6d6bac4b5db3b6d6298dae70554f75025ef269d  Audit.lean
+bc83725d44ffa5756a6b2567bf6dc6210e5c4dd0967ca4f7b1da4840d60000a5  check_oma.py
+7cac856db5a80818d3580026241279183948916df60f811f051068e111002cfb  lakefile.toml
+df1f2e6eb8654f8f6b76520bc308c03f47c9ea5d90e45eb0737fb8fd5eaf64f2  lake-manifest.json
+3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71  lean-toolchain
+
+SHA-256 of the open-math-agents sources used for the optional check
+
+83f4afc4c8c3d55617303208c5a2acb2aec9ff5776e95fd5e23944ee6d5685ee  statements/arxiv-1811.10503.lean
+cd08dc1b6943c1e2987d121825a2d23602408783fdf956d6a098a525ce668734  reductions/arxiv-1811.10503.R2.H2.R1.H1.R1.H2.R1.lean
+b96252f7546d2ed8160e971f887a87b791f5ba15d863add448e03a87c76f78a4  reductions/arxiv-1811.10503.R2.H2.R1.H1.R1.lean
+05ec9d3713e9eb19877416dc7e855e70c1e9bcc5ebf837f4f72cd0d68f893132  reductions/arxiv-1811.10503.R2.H2.R1.lean
+fb2d8513d51be0c85d686e2e3420002ae0972e87ff71a6d6b4c1f895da8de740  reductions/arxiv-1811.10503.R2.lean
